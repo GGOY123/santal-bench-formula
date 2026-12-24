@@ -19,6 +19,7 @@
 // characters, inside the 1-1000 gate. The validator below
 // re-derives the 8.0 g scent total and 20% dilution from the
 // gram list, so a typo in either fails loudly before writing.
+// No dependencies; run with Node's type stripping.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry = `Worksheet: 40 g at 20% = 8.0 g scent oils + 32.0 g perfumer's alcohol (solvent, not a note).
