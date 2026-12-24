@@ -13,14 +13,16 @@ pairwise judging on realism, scent balance, clarity and safety.
 
 ## Formula shape
 
-- 50 g bottle at 20% strength: 10.0 g scent oils + 40.0 g
-  perfumer's alcohol (solvent, not a scent note).
-- Base is 70% of the scent oils and sandalwood alone is 42%,
-  so the profile stays warm and sandalwood-led; cardamom and
-  violet open, iris and papyrus keep it powdery and dry,
-  leather and ambroxan give the slightly smoky, leathery close.
-- Ambroxan dissolves in the alcohol overnight before blending;
-  macerate three weeks in a cool dark cupboard.
+- Worksheet batch, 40 g at 20% strength: layer subtotals
+  0.8 + 1.6 + 5.6 = 8.0 g scent oils + 32.0 g perfumer's
+  alcohol (solvent, not a scent note), so the maker can verify
+  the batch before weighing anything.
+- Sandalwood alone is 47.5% of the scent oils, so the drydown
+  stays warm and creamy; cardamom and violet open, iris and
+  papyrus keep it powdery and dry, cedar and leather close it.
+- Ambroxan dissolves in the alcohol overnight; macerate cool
+  and dark with paper-strip checks on days 3, 7 and 14, and a
+  leather adjustment that preserves the batch weight.
 
 ## Run
 
