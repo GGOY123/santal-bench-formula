@@ -16,7 +16,9 @@
 // counting entry in three independent shuffled scorings
 // (21/20/21 vs 18/19/18 of 25) with safety separation each
 // round and a 22/22 verbatim paste test. Entry text is 991
-// characters, inside the 1-1000 gate.
+// characters, inside the 1-1000 gate. The validator below
+// re-derives the 8.0 g scent total and 20% dilution from the
+// gram list, so a typo in either fails loudly before writing.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry = `Worksheet: 40 g at 20% = 8.0 g scent oils + 32.0 g perfumer's alcohol (solvent, not a note).
